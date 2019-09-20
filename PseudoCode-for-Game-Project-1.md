@@ -15,3 +15,5 @@
 //Game Format-Entertaining
 -Music and Lyric Creation App
 -Music from Soundcloud, images from giphy, 
+
+//Store the id in local storage or firebase database. 
