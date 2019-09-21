@@ -1,3 +1,14 @@
+
+Project Name :The Wild Music Experience Project
+
+Project Type :Rich Media End User Experience 
+
+Solution: This Is Being Developed For End User Entertainment Purposes By Fusing Music, Lyrics, Visual Images In A Rich Looking Front End UI That Encompasses An Overall Experience By Randomly Being Funny, Socially Interactive, Outrageous, While Being Musically And Visually Stimulating And Appealing.
+
+Features: Website And Or App Will Link Music, Gifs And Lyrics From API Sources Where The User Can Select Pre-Defined Button Content Or Create A Customized Experience By Searching Keyword Content Inputted By The User.
+
+
+Project Parameters
 //Music & Socially Conscious Project & Game
 
 //Search for free APIs
@@ -15,5 +26,6 @@
 //Game Format-Entertaining
 -Music and Lyric Creation App
 -Music from Soundcloud, images from giphy, 
+- Ajax Call Will Be Used To Fuse Multiple API Sources For 1 End User Experience
 
 //Store the id in local storage or firebase database. 
